@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+data/profile.json
+data/undo_log.json
+data/activity_log.json
+settings.json
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
